@@ -1,0 +1,29 @@
+Package: sentinel
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: admin
+Maintainer: Chael250 <Chael250@users.noreply.github.com>
+Installed-Size: 644
+Depends: python3-dotenv (>= 1.0.1), python3-httpx (>= 0.27), python3-pydantic (>= 2.7), python3-rich (>= 13.7), python3-typer (>= 0.12), python3-yara (>= 4.5), python3:any, python3 (>= 3.12)
+Suggests: chkrootkit, rkhunter
+Filename: pool/main/s/sentinel/sentinel_0.1.0_all.deb
+Size: 120596
+MD5sum: 1b3ba578fd77938660b05a85b0303b05
+SHA1: 596573c5837b37b4bd08b9bbaf3c73eec26cb5e4
+SHA256: 411223b6d0115ea5193630436d6cb41036e0e5fbbca3600688decdf9fbb1543a
+SHA512: ff204bb809a673973cadb48ff8fb5b893bb3f38ab9620b2f7c831f5940fd22dfc105355b0f00e9b1ba4e473b5fab2c3ac7777f12ae61fa8e019ded9232b64288
+Homepage: https://cyberchefs.github.io/Sentinel-apt/
+Description: read-only endpoint malware scanner and host hunter
+ Sentinel scans files and directories for malware using local hash
+ signatures, YARA rules and documented static heuristics, with optional
+ hash-only reputation lookups against VirusTotal and MalwareBazaar.
+ .
+ The "sentinel hunt" command inspects the running host for cryptominers,
+ persistence backdoors, rootkit and kernel anomalies, package integrity
+ problems, malicious VS Code-family extensions and exposed credentials,
+ and writes an offline HTML, Markdown and JSON report.
+ .
+ Sentinel never executes, modifies, deletes, quarantines or uploads the
+ files it inspects.
+
