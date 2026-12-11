@@ -27,3 +27,32 @@ Description: read-only endpoint malware scanner and host hunter
  Sentinel never executes, modifies, deletes, quarantines or uploads the
  files it inspects.
 
+Package: sentinel
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: Chael250 <Chael250@users.noreply.github.com>
+Installed-Size: 651
+Depends: python3-dotenv (>= 1.0.1), python3-httpx (>= 0.27), python3-pydantic (>= 2.7), python3-rich (>= 13.7), python3-typer (>= 0.12), python3-yara (>= 4.5), python3:any, python3 (>= 3.12)
+Suggests: chkrootkit, rkhunter
+Filename: pool/main/s/sentinel/sentinel_0.1.1_all.deb
+Size: 122744
+MD5sum: 527a93d8296c4159d13a06ae3ba834a2
+SHA1: 4bcf3aaa32184b128cee101e23b69c7e18bee2e7
+SHA256: c842860be155b6757d22dc06acdd8d954e2a64792d9791f6783c48b801a71ca8
+SHA512: c53929a87e7db0dd5d8cfc4602f1392382b9d7aba8e948da3eb493b72c2fbee4be76e51630d9c1555d7ca479f2f60d893af655c8847009859c9284f1a43f7dbc
+Homepage: https://cyberchefs.github.io/Sentinel-apt/
+Description: read-only endpoint malware scanner and host hunter
+ Sentinel scans files and directories for malware using local hash
+ signatures, YARA rules and documented static heuristics, with optional
+ hash-only reputation lookups against VirusTotal and MalwareBazaar.
+ .
+ The "sentinel hunt" command inspects the running host for cryptominers,
+ persistence backdoors, rootkit and kernel anomalies, package integrity
+ problems, malicious VS Code-family extensions and exposed credentials,
+ and writes an offline HTML, Markdown and JSON report.
+ .
+ Sentinel never executes, modifies, deletes, quarantines or uploads the
+ files it inspects.
+
