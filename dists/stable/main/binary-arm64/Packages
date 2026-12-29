@@ -85,3 +85,42 @@ Description: read-only endpoint malware scanner and host hunter
  Sentinel never executes, modifies, deletes, quarantines or uploads the
  files it inspects.
 
+Package: sentinel
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: admin
+Maintainer: Chael250 <Chael250@users.noreply.github.com>
+Installed-Size: 1926
+Depends: python3-dotenv (>= 1.0.1), python3-httpx (>= 0.27), python3-pydantic (>= 2.7), python3-rich (>= 13.7), python3-typer (>= 0.12), python3-yara (>= 4.5), python3:any, python3 (>= 3.12)
+Recommends: python3-fastapi, python3-uvicorn, python3-watchdog
+Suggests: chkrootkit, rkhunter
+Filename: pool/main/s/sentinel/sentinel_0.3.0_all.deb
+Size: 411708
+MD5sum: de4060ac701a482083e2eab3af0ffc1d
+SHA1: 0d7879a1d746beec2acdcc4f82f1bce3129e3397
+SHA256: 5c74dfabbc90615fe29da50375a9ee3fdfe667eb46f0068edcc4046c06e79030
+SHA512: e4ae3d89e1ff18d8dd231e07a8e23847741de7a372d64f2e5f7adc6a305d9bc2f64d046300221592782f208725661287e7167805f4b67d535ab0104ddccf2067
+Homepage: https://cyberchefs.github.io/Sentinel-apt/
+Description: read-only endpoint malware scanner and host hunter
+ Sentinel scans files and directories for malware using local hash
+ signatures, YARA rules and documented static heuristics, with optional
+ hash-only reputation lookups against VirusTotal and MalwareBazaar.
+ .
+ The "sentinel hunt" command inspects the running host for cryptominers,
+ persistence backdoors, rootkit and kernel anomalies, package integrity
+ problems, malicious VS Code-family extensions and exposed credentials,
+ and writes an offline HTML, Markdown and JSON report.
+ .
+ "sentinel serve" opens a browser interface for scans, hunts, detections,
+ quarantine, history, signatures and settings. It listens on 127.0.0.1 only and needs
+ the recommended python3-fastapi and python3-uvicorn packages.
+ .
+ Optional background scanning: scheduled scans and real-time monitoring of
+ chosen folders, as systemd user units (real-time needs the recommended
+ python3-watchdog). Both are off by default, run offline and only report.
+ .
+ Scans and hunts never execute, modify, delete, quarantine or upload the
+ files they inspect. "sentinel quarantine" moves a flagged file into a
+ vault only after the user confirms that one file.
+
